@@ -8,4 +8,3 @@ Spring Boot 4.2.1, Spring AI 2.1.1, Java 17 or newer. No database to install: th
 3. Open http://localhost:8080
 
 Tested with a stand-in Gemini server, not yet with a real key.
-# docchat
